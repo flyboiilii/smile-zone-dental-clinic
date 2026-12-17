@@ -51,10 +51,12 @@ html.js .reveal.in{opacity:1;transform:none}
 .pt-body{margin:.6rem 0 0;font-size:1rem;line-height:1.65}
 @media(max-width:767px){.hero-brand{padding-bottom:1.25rem}}
 
-.hero--photo .hero-grid{display:block}
+.hero--photo .hero-grid{display:flex;flex-direction:column-reverse}
 .hero--photo .hero-image{position:relative;width:100%;height:52vh;min-height:320px;margin:0}
 .hero--photo .hero-copy{padding-top:1.75rem}
-.hero--statement .hero-title{display:none}
+.hero--statement .hero-copy{display:flex;flex-direction:column}
+.hero--statement .hero-title{display:block;order:3;font-size:1.05rem;letter-spacing:.06em;text-transform:uppercase;margin-top:1.5rem}
+.hero--statement .hero-actions{order:4}
 .hero--statement .hero-lead{font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.25;font-weight:600;margin-top:.5rem}
 .hero--statement .eyebrow{display:none}
 .hero--statement .hero-stats{display:none}
