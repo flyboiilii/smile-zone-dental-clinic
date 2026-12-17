@@ -35,6 +35,13 @@ html.js .reveal.in{opacity:1;transform:none}
 .scope-cell{display:flex;align-items:flex-start;gap:.75rem}
 .scope-cell p{margin:0;font-size:1.0625rem;line-height:1.5;color:var(--brand-ink)}
 .scope-mark{color:var(--brand-forest);font-size:.9rem;line-height:1.7}
+
+.service-list{list-style:none;margin:1.75rem 0 0;padding:0;display:grid;gap:.6rem 2rem;grid-template-columns:1fr}
+@media(min-width:640px){.service-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.service-list li{position:relative;padding-inline-start:1.1rem;font-size:1.0625rem;line-height:1.6}
+.service-list li:before{content:"✦";position:absolute;inset-inline-start:0;color:var(--brand-forest);font-size:.8rem;top:.35rem}
+.num-nowrap{white-space:nowrap}
+.nw{white-space:nowrap}
 </style><noscript><style>#loader{display:none}html.js .reveal{opacity:1;transform:none}</style></noscript></head><body><div id="loader"><p class="lw">Smile Zone Dental Clinic</p><div class="lb"></div></div><a href="#main" class="skip-link">Skip to content</a><header class="relative z-40 bg-alabaster"><div class="container-x h-[72px] flex items-center justify-between gap-6">
 <a class="wordmark text-graphite" href="/smile-zone-dental-clinic/ar" title="Smile Zone Dental Clinic">Smile Zone Dental Clinic</a>
 <nav class="hidden lg:flex items-center gap-7" aria-label="Menu"><a href="#guide" class="text-sm text-muted">Patient guide</a><a href="#visit" class="text-sm text-muted">Booking</a>
